@@ -28,7 +28,7 @@
         "eslint": "^10.15.0",
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-jsdoc": "^65.5.4",
-        "glob": "^14.0.6",
+        "glob": "^15.0.20",
         "globals": "^17.14.0",
         "happy-dom": "^21.0.4",
         "lightningcss": "^1.33.0",
